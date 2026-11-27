@@ -51,14 +51,14 @@ export default function HomePage() {
               style={{ background: "radial-gradient(circle, #2EC4B6 0%, transparent 68%)" }}
             />
             {hasPhoto ? (
-              <div className="relative h-[340px] w-[260px] sm:h-[420px] sm:w-[320px]">
+              <div className="relative h-[340px] w-[260px] overflow-hidden rounded-[130px_130px_24px_24px] border border-[#222A33] bg-[#11161D] sm:h-[420px] sm:w-[320px] sm:rounded-[160px_160px_24px_24px]">
                 <Image
                   src="/me.png"
                   alt={home.photoAlt}
                   fill
                   priority
                   sizes="(min-width: 640px) 320px, 260px"
-                  className="object-contain object-bottom"
+                  className="object-cover object-center"
                 />
               </div>
             ) : (
